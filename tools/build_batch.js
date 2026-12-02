@@ -15,7 +15,7 @@ function slot(n) {
   if (n === 1) return { d: '2026-12-01', t: '14:50' };
   n = ({ 10: 6, 6: 10, 13: 9, 9: 13 })[n] || n; // keep weekend post on Saturday, reset post on Monday
   const i = n - 2, day = 3 + Math.floor((i + 1) / 2);
-  return { d: `2026-12-${String(day).padStart(2, '0')}`, t: i % 2 === 0 ? '20:30' : '12:30' };
+  return { d: `2026-12-${String(day).padStart(2, '0')}`, t: i % 2 === 0 ? '18:30' : '12:30' };
 }
 
 const css = `
